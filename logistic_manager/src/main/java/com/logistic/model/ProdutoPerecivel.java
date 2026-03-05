@@ -46,7 +46,7 @@ public class ProdutoPerecivel extends ProdutosTransportados{
             System.out.println("O produto já venceu");
         }
         
-        return getFrete();
+        return Math.round(getFrete());
     }
 
     /** Define quantidade de dias até vencer. */

@@ -22,7 +22,7 @@ public class ProdutoVolumoso extends ProdutosTransportados{
     public double calcularFrete(){
         /** Calcula frete com base no peso taxável. */
         setFrete(getPesoTaxavel()*1.50);
-        return getFrete();
+        return Math.round(getFrete());
     }
 
     public double medirVolume(){

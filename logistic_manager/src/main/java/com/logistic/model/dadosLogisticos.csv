@@ -1,62 +1,32 @@
 "
 Categoria: PERECIVEL
-Id: 552
-Nome: gsdg
-Data de hoje: 2026-02-25
-Validade: 2026-09-25
-Peso: 26.0
-Frete: 39.0"
-"
-Id: 748
-Categoria: PERIGOSO
-Classe de risco: 1
-Nome: dsad
-Peso: 2.0
-Frete: 3.5999999999999996"
-"
-Categoria: PERECIVEL
-Id: 836
-Nome: macarr∆o
-Data de hoje: 2026-02-26
-Validade: 2026-09-25
-Peso: 1.0
-Frete: 1.5"
-"
-Id: 552
-Categoria: VOLUMOSO
-Nome: isopor
-Peso: 3.0
-Volume: 0.0016800000000000003
-Peso Taxavel: 3.0
-Frete: 4.5"
-"
-Categoria: PERECIVEL
-Id: 266
-Nome: fsa
-Data de hoje: 2026-02-26
-Validade: 2025-10-21
-Peso: 2.0
-Frete: 3.0"
-"
-Categoria: PERECIVEL
-Id: 854
-Nome: feijao
-Data de hoje: 2026-02-26
-Validade: 2027-02-05
-Peso: 25.0
-Frete: 37.5"
-"
-Id: 398
-Categoria: PERIGOSO
-Classe de risco: 5
-Nome: gasolina
-Peso: 29.0
-Frete: 87.0"
-"
-Categoria: PERECIVEL
-Id: 708
-Nome: ll
+Id: 910
+Nome: Quejio Artesanal
 Data de hoje: 2026-03-04
-Validade: 2026-12-04
+Validade: 2026-06-23
 Peso: 5.0
 Frete: 7.5"
+"
+Id: 137
+Categoria: VOLUMOSO
+Nome: Conjunto de cadeiras
+Peso: 120.0
+Volume: 0.216
+Peso Taxavel: 120.0
+Frete: 180.0"
+"
+Categoria: PERECIVEL
+Id: 699
+Nome: Queijo
+Data de hoje: 2026-03-04
+Validade: 2026-03-12
+Peso: 5.0
+Frete: 19.5"
+"
+Id: 186
+Categoria: VOLUMOSO
+Nome: Conjunto de cadeiras
+Peso: 120.0
+Volume: 0.216
+Peso Taxavel: 120.0
+Frete: 180.0"

@@ -20,7 +20,7 @@ public class ProdutoPerigoso extends ProdutosTransportados{
     @Override
     public double calcularFrete(){
         setFrete((getPeso() * 1.50) * (1 + getClasseDeRisco() * 0.20));
-        return getFrete();
+        return Math.round(getFrete());
     }
 
     /**
