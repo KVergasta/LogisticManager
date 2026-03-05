@@ -164,7 +164,7 @@ public class ViewConsole {
             
 
     public void menu(){
-        System.out.println("--------------------------------------------\n1- Adicionar Produto perecivel\n2- Adicionar Produto volumoso\n3- Adicionar Produto perigoso\n4- Itens já cadastrados no BD\n5- Listar os itens da lista\n6- Remover item da lista\n0- Salvar e Sair");
+        System.out.println("--------------------------------------------\n1- Adicionar Produto perecivel\n2- Adicionar Produto volumoso\n3- Adicionar Produto perigoso\n4- Visualizar Registros (CSV)\n5- Exibir Inventário Atual\n6- Remover Registro do Inventário\n0- Salvar e Sair");
     }
 
     public void coletarDadosBasicos(){
