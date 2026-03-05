@@ -1,0 +1,12 @@
+com\logistic\model\TipoDoProduto.class
+com\logistic\service\AnswerExceptionService.class
+com\logistic\Main.class
+com\logistic\model\ProdutoVolumoso.class
+com\logistic\model\ManipulaArquivo.class
+com\logistic\view\ViewConsole.class
+com\logistic\service\LogisticaService.class
+com\logistic\App.class
+com\logistic\model\ProdutoPerigoso.class
+com\logistic\model\ProdutoPerecivel.class
+com\logistic\model\ProdutosTransportados.class
+com\logistic\model\WrongAnwserException.class
